@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Henrique Montagem de Móveis — montagem, desmontagem, ajustes e pequenos reparos em Mauá e região.">
+  <meta name="theme-color" content="#ff6900">
+  <title>Henrique Montagem de Móveis | Nova versão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--orange:#ff6900;--orange2:#ff8a1f;--black:#070707;--dark:#111;--dark2:#181818;--white:#fff;--muted:#aaa;--line:#303030;--soft:#f4f4f4;--green:#25d366;--radius:18px;--shadow:0 20px 55px rgba(0,0,0,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:#171717;line-height:1.55;background:#fff}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.container{width:min(1160px,calc(100% - 32px));margin:auto}.section{padding:88px 0}.dark{background:radial-gradient(circle at 85% 15%,rgba(255,105,0,.13),transparent 30%),var(--black);color:#fff}.light{background:var(--soft)}
+    .header{position:sticky;top:0;z-index:1000;background:rgba(7,7,7,.97);border-bottom:1px solid #292929;backdrop-filter:blur(12px)}.header-inner{height:78px;display:flex;align-items:center;gap:25px}.logo{width:185px}.logo img{display:block;width:100%;height:auto}.nav{margin-left:auto;display:flex;align-items:center;gap:20px}.nav a{font-size:12px;font-weight:800;text-transform:uppercase;color:#ddd}.nav a:hover{color:var(--orange)}.btn{border:0;border-radius:11px;padding:13px 19px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--orange);color:#111;box-shadow:0 8px 24px rgba(255,105,0,.22)}.primary:hover{background:var(--orange2);transform:translateY(-1px)}.outline{background:transparent;color:#fff;border:1px solid #666}.outline:hover{border-color:var(--orange);color:var(--orange)}.large{padding:16px 25px}.menu{display:none;margin-left:auto;background:none;color:#fff;border:0;font-size:28px}
+    .hero{min-height:650px;display:grid;align-items:center}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{font-size:12px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--orange)}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase}.hero h1{font-size:clamp(50px,7vw,84px);line-height:.9;letter-spacing:-.02em;margin:16px 0 22px}.hero h1 span{display:block;color:var(--orange)}.hero p{color:#ccc;font-size:18px;max-width:620px}.hero .location{color:#fff;font-weight:800;font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}.trust{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:var(--orange);font-size:14px;font-weight:900}.trust span{color:#ddd;font-weight:600}.hero-photo{position:relative;min-height:480px;display:flex;align-items:center;justify-content:center}.hero-photo img{width:min(100%,520px);height:430px;object-fit:cover;border:2px solid var(--orange);border-radius:24px;box-shadow:var(--shadow);position:relative;z-index:2}.ring{position:absolute;width:390px;height:390px;border:1px solid rgba(255,105,0,.45);border-radius:50%;box-shadow:0 0 0 35px rgba(255,105,0,.035),0 0 0 70px rgba(255,105,0,.02)}.badge{position:absolute;right:0;bottom:22px;z-index:3;background:#111;border:1px solid var(--orange);border-radius:14px;padding:13px 17px;color:#fff}.badge strong{display:block;color:var(--orange);font:800 27px 'Barlow Condensed'}
+    .heading{text-align:center;max-width:760px;margin:0 auto 40px}.heading h2{font-size:clamp(40px,5vw,58px);line-height:.95;margin:10px 0}.heading p{color:#666}.dark .heading p{color:#aaa}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #ddd;border-radius:var(--radius);padding:25px;box-shadow:0 8px 28px rgba(0,0,0,.05)}.dark .card{background:#121212;border-color:#2d2d2d}.icon{font-size:36px;margin-bottom:10px}.card h3{font-size:28px;margin:0 0 8px}.card p{font-size:14px;color:#666}.dark .card p{color:#999}.card .btn{width:100%;margin-top:10px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{background:#fff;border:1px solid #ddd;border-radius:var(--radius);padding:24px}.step b{font:800 45px 'Barlow Condensed';color:var(--orange)}.step h3{font-size:27px;margin:10px 0 5px}.step p{color:#666;font-size:13px;margin:0}.cities{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.city-box{background:#fff;border-radius:20px;border:1px solid #ddd;padding:28px}.city-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.city-list div{padding:18px;border-left:4px solid var(--orange);border-radius:11px;background:#fafafa;font-weight:800}
+    .quote{max-width:930px;margin:auto;background:#111;border:1px solid #2d2d2d;border-radius:24px;padding:28px;box-shadow:var(--shadow)}.quote h2{font-size:42px;margin:0 0 8px}.quote p{color:#aaa}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.choice{background:#181818;color:#fff;border:1px solid #383838;border-radius:13px;padding:17px;cursor:pointer;text-align:left}.choice:hover,.choice.active{border-color:var(--orange);background:rgba(255,105,0,.08)}.choice strong,.choice small{display:block}.choice small{color:#999;margin-top:4px}.selected{display:none;margin-top:20px;padding:18px;border:1px solid var(--orange);border-radius:14px;color:#fff}.selected strong{color:var(--orange)}
+    .schedule{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}.schedule h2{font-size:56px;line-height:.92;margin:10px 0}.schedule p{color:#666}.form{background:#fff;border:1px solid #ddd;border-radius:20px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:var(--shadow)}.form label{font-size:12px;font-weight:800}.form input,.form select,.form textarea{width:100%;margin-top:6px;padding:13px;border:1px solid #ccc;border-radius:10px;background:#fafafa}.form textarea{min-height:110px}.full{grid-column:1/-1}.form .btn{grid-column:1/-1}
+    .cta{background:linear-gradient(100deg,var(--orange),#ff8b28);text-align:center;padding:75px 0;color:#111}.cta h2{font-size:clamp(42px,6vw,66px);line-height:.92;max-width:800px;margin:12px auto}.cta p{font-size:17px}.cta .actions{justify-content:center}.footer{background:#050505;color:#fff;padding:42px 0;border-top:1px solid #222}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}.footer img{width:220px}.footer p,.footer a{color:#999;font-size:13px}.footer a:hover{color:var(--orange)}.float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;z-index:1100;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+    @media(max-width:900px){.nav,.header-cta{display:none}.menu{display:block}.hero-grid,.schedule,.cities{grid-template-columns:1fr}.hero{padding:65px 0}.hero-photo{min-height:390px}.hero-photo img{height:340px}.grid3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.quote-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.container{width:min(100% - 22px,1160px)}.section{padding:68px 0}.logo{width:150px}.hero h1{font-size:52px}.hero p{font-size:16px}.actions .btn{width:100%}.trust,.grid3,.steps,.quote-grid,.city-list,.form,.footer-grid{grid-template-columns:1fr}.hero-photo{min-height:320px}.hero-photo img{height:280px}.ring{width:270px;height:270px}.badge{right:4px;bottom:8px}.schedule h2{font-size:45px}.float{width:54px;height:54px;right:15px;bottom:15px}}
+  </style>
+</head>
+<body>
+<header class="header"><div class="container header-inner">
+  <a class="logo" href="#inicio"><img src="assets/logo/logo-henrique.png" alt="Henrique Montagem de Móveis"></a>
+  <nav class="nav"><a href="#servicos">Serviços</a><a href="#moveis">Móveis</a><a href="#como">Como funciona</a><a href="#orcamento">Orçamento</a><a href="#agenda">Agendamento</a></nav>
+  <button class="btn primary header-cta" data-quote>ORÇAR AGORA</button><button class="menu" id="menu" aria-label="Abrir menu">☰</button>
+</div></header>
+
+<main>
+<section class="hero dark" id="inicio"><div class="container hero-grid">
+  <div><span class="eyebrow">Henrique Montagem de Móveis</span><h1>Seu móvel montado <span>do jeito certo.</span></h1><p>Montagem, desmontagem, ajustes, troca de ferragens e pequenos reparos em móveis.</p><p class="location">Atendimento profissional em Mauá e região.</p><div class="actions"><button class="btn primary large" data-quote>ORÇAR AGORA</button><a class="btn outline large" href="#agenda">AGENDAR SERVIÇO</a></div><div class="trust"><div>✓ <span>Atendimento profissional</span></div><div>✓ <span>Orçamento rápido</span></div><div>✓ <span>Pagamento facilitado</span></div><div>✓ <span>Mauá e região</span></div></div></div>
+  <div class="hero-photo"><div class="ring"></div><img src="assets/images/hero-montagem.jpg" alt="Montagem profissional de móveis"><div class="badge"><strong>100%</strong> compromisso com o acabamento</div></div>
+</div></section>
+
+<section class="section" id="servicos"><div class="container"><div class="heading"><span class="eyebrow">Serviços</span><h2>Soluções para seu móvel</h2><p>Um serviço profissional, organizado e pensado para deixar o móvel pronto para uso.</p></div><div class="grid3">
+  <article class="card"><div class="icon">🔧</div><h3>Montagem</h3><p>Montagem de móveis novos com atenção aos detalhes e ao acabamento.</p><button class="btn primary" data-quote>Solicitar orçamento</button></article>
+  <article class="card"><div class="icon">↔️</div><h3>Desmontagem</h3><p>Desmontagem cuidadosa para mudança, reforma ou transporte.</p><button class="btn primary" data-quote>Solicitar orçamento</button></article>
+  <article class="card"><div class="icon">⚙️</div><h3>Ajustes e reparos</h3><p>Correções, ajustes e pequenos reparos para recuperar a funcionalidade.</p><button class="btn primary" data-quote>Solicitar orçamento</button></article>
+</div></div></section>
+
+<section class="section dark" id="moveis"><div class="container"><div class="heading"><span class="eyebrow">Tipos de móveis</span><h2>Montamos diversos móveis</h2><p>Escolha uma categoria para iniciar seu orçamento.</p></div><div class="grid3">
+  <article class="card"><div class="icon">🚪</div><h3>Guarda-roupas</h3><p>Portas de correr, abrir, módulos e modelos diversos.</p><button class="btn primary" data-item="Guarda-roupa">Escolher</button></article>
+  <article class="card"><div class="icon">🛏️</div><h3>Camas</h3><p>Camas de casal, solteiro, box, baú e estruturas.</p><button class="btn primary" data-item="Cama">Escolher</button></article>
+  <article class="card"><div class="icon">📺</div><h3>Rack e painel</h3><p>Racks, painéis e conjuntos para sala.</p><button class="btn primary" data-item="Rack ou painel">Escolher</button></article>
+  <article class="card"><div class="icon">🍽️</div><h3>Mesas</h3><p>Mesas, escrivaninhas e conjuntos.</p><button class="btn primary" data-item="Mesa">Escolher</button></article>
+  <article class="card"><div class="icon">🗄️</div><h3>Armários</h3><p>Armários de cozinha, banheiro e outros ambientes.</p><button class="btn primary" data-item="Armário">Escolher</button></article>
+  <article class="card"><div class="icon">➕</div><h3>Outro</h3><p>Não encontrou seu móvel? Envie os detalhes pelo orçamento.</p><button class="btn primary" data-quote>Outro móvel</button></article>
+</div></div></section>
+
+<section class="section light" id="como"><div class="container"><div class="heading"><span class="eyebrow">Processo</span><h2>Como funciona</h2></div><div class="steps">
+  <article class="step"><b>01</b><h3>Solicite</h3><p>Informe o serviço, móvel, cidade e envie as fotos.</p></article>
+  <article class="step"><b>02</b><h3>Receba</h3><p>Analisamos as informações e preparamos seu orçamento.</p></article>
+  <article class="step"><b>03</b><h3>Aprove</h3><p>Você confere o valor e confirma o serviço.</p></article>
+  <article class="step"><b>04</b><h3>Agende</h3><p>Escolha uma data disponível para o atendimento.</p></article>
+</div></div></section>
+
+<section class="section dark" id="orcamento"><div class="container"><div class="quote"><span class="eyebrow">Orçamento online</span><h2>Comece agora</h2><p>Selecione o tipo de serviço. Nesta versão, o formulário é demonstrativo e não altera o site original.</p><div class="quote-grid"><button class="choice" data-service="Montagem"><strong>🔧 Montagem</strong><small>Móvel novo ou usado</small></button><button class="choice" data-service="Desmontagem"><strong>↔️ Desmontagem</strong><small>Para mudança ou reforma</small></button><button class="choice" data-service="Ajustes e reparos"><strong>⚙️ Ajustes</strong><small>Correções e pequenos reparos</small></button></div><div class="selected" id="selected">Serviço selecionado: <strong id="selectedService"></strong><br><button class="btn primary" style="margin-top:12px" id="continueQuote">Continuar orçamento</button></div></div></div></section>
+
+<section class="section" id="agenda"><div class="container schedule"><div><span class="eyebrow">Agendamento</span><h2>Escolha seu melhor momento.</h2><p>Na versão completa, esta área será ligada ao Google Sheets para mostrar somente datas e horários realmente disponíveis.</p><a class="btn primary" href="#orcamento">Solicitar orçamento primeiro</a></div><form class="form" id="scheduleForm"><label>Nome<input required name="name" placeholder="Seu nome"></label><label>WhatsApp<input required name="phone" placeholder="(11) 99999-9999"></label><label>Data desejada<input required type="date" name="date"></label><label>Período<select required name="period"><option value="">Selecione</option><option>Manhã</option><option>Tarde</option><option>Dia inteiro</option></select></label><label class="full">Observações<textarea name="notes" placeholder="Conte algo importante sobre o serviço"></textarea></label><button class="btn primary" type="submit">Solicitar agendamento</button></form></div></section>
+
+<section class="cta"><div class="container"><span class="eyebrow">Henrique Montagem de Móveis</span><h2>Montagem precisa. Acabamento profissional.</h2><p>Mauá, Ribeirão Pires, Santo André, São Bernardo do Campo e São Caetano do Sul.</p><div class="actions"><button class="btn btn-dark" data-quote>ORÇAR AGORA</button><a class="btn btn-dark" href="#agenda">AGENDAR SERVIÇO</a></div></div></section>
+</main>
+
+<footer class="footer"><div class="container footer-grid"><div><img src="assets/logo/logo-henrique.png" alt="Logo Henrique Montagem de Móveis"><p>Montagem, desmontagem, ajustes e pequenos reparos.</p></div><div><strong>Atendimento</strong><p>Mauá e região</p><p>Segunda a sábado</p></div><div><strong>Links</strong><p><a href="#servicos">Serviços</a></p><p><a href="#orcamento">Orçamento</a></p><p><a href="#agenda">Agendamento</a></p></div></div></footer>
+<a class="float" href="https://wa.me/5511941216259" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+
+<script>
+  const menu=document.getElementById('menu');
+  menu?.addEventListener('click',()=>{document.querySelector('.nav').classList.toggle('mobile-open')});
+  const quoteButtons=document.querySelectorAll('[data-quote]');
+  quoteButtons.forEach(btn=>btn.addEventListener('click',()=>document.getElementById('orcamento').scrollIntoView({behavior:'smooth'})));
+  const selected=document.getElementById('selected');
+  const selectedService=document.getElementById('selectedService');
+  document.querySelectorAll('[data-service]').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('[data-service]').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active'); selectedService.textContent=btn.dataset.service; selected.style.display='block';
+  }));
+  document.querySelectorAll('[data-item]').forEach(btn=>btn.addEventListener('click',()=>{
+    document.getElementById('orcamento').scrollIntoView({behavior:'smooth'});
+    selectedService.textContent='Montagem de '+btn.dataset.item; selected.style.display='block';
+  }));
+  document.getElementById('continueQuote')?.addEventListener('click',()=>alert('Próxima etapa: formulário completo de orçamento.'));
+  const date=document.querySelector('input[type="date"]'); if(date){const d=new Date();d.setDate(d.getDate()+1);date.min=d.toISOString().slice(0,10)}
+  document.getElementById('scheduleForm')?.addEventListener('submit',e=>{e.preventDefault();alert('Solicitação registrada visualmente. A integração com Google Sheets será feita na próxima etapa.')});
+</script>
+</body>
+</html>
